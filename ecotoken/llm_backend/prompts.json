@@ -1,0 +1,565 @@
+{
+  "pranayaa23241a6140@grietcollege.com": [
+    {
+      "id": 1,
+      "name": "Hi hello how are you",
+      "original": "Hi hello how are you",
+      "compressed": "Hi hello"
+    },
+    {
+      "id": 2,
+      "name": "hey how you doin",
+      "original": "hey how you doin",
+      "compressed": "hey how"
+    },
+    {
+      "id": 3,
+      "name": "how to implement full stack ap...",
+      "original": "how to implement full stack app",
+      "compressed": "implement full stack"
+    },
+    {
+      "id": 4,
+      "name": "jdfnnik n",
+      "original": "jdfnnik n",
+      "compressed": ""
+    },
+    {
+      "id": 5,
+      "name": "jdfnnik n",
+      "original": "jdfnnik n",
+      "compressed": ""
+    },
+    {
+      "id": 6,
+      "name": "c m fcn",
+      "original": "c m fcn",
+      "compressed": "m"
+    },
+    {
+      "id": 7,
+      "name": "fncnkdhv,",
+      "original": "fncnkdhv,",
+      "compressed": ""
+    },
+    {
+      "original": "sdnjcdjncck,m",
+      "compressed": "",
+      "origin_tokens": 1,
+      "compressed_tokens": 0,
+      "energy": {
+        "before": 0.002,
+        "after": 0.0,
+        "saved": 0.002
+      },
+      "water": {
+        "before": 0.001,
+        "after": 0.0,
+        "saved": 0.001
+      }
+    },
+    {
+      "original": "Hello everyone,\r\nWe chose this project because we wanted to reduce the unnecessary use of energy and resources in AI tools.\r\n\r\nEvery time we use AI like ChatGPT or Gemini, a lot of tokens are processed. This uses electricity and water in data centers. When millions of people do this every day, it causes a big environmental impact.\r\n\r\nOur project solves this by optimizing or compressing prompts before sending them to the AI. It keeps the meaning the same but makes the prompt shorter and more efficient.\r\n\r\nWe also built a dashboard that shows how many tokens, energy, and water are saved after optimization.\r\n\r\nSo our main goal is to make AI usage more eco-friendly and efficient \u2014 saving energy, water, and time with every optimized prompt.",
+      "compressed": "chose project reduce use energy resources in AI tools. AI like ChatGPT Gemini tokens processed uses electricity water in data centers millions causes environmental impact. project solves optimizing prompts before AI keeps meaning same prompt shorter efficient. built dashboard tokens energy water saved after optimization. goal make AI usage eco - friendly efficient saving energy water time with optimized prompt",
+      "origin_tokens": 127,
+      "compressed_tokens": 60,
+      "energy": {
+        "before": 0.254,
+        "after": 0.12,
+        "saved": 0.134
+      },
+      "water": {
+        "before": 0.127,
+        "after": 0.06,
+        "saved": 0.067
+      }
+    },
+    {
+      "original": "Hello everyone,\r\nWe chose this project because we wanted to reduce the unnecessary use of energy and resources in AI tools.\r\n\r\nEvery time we use AI like ChatGPT or Gemini, a lot of tokens are processed. This uses electricity and water in data centers. When millions of people do this every day, it causes a big environmental impact.\r\n\r\nOur project solves this by optimizing or compressing prompts before sending them to the AI. It keeps the meaning the same but makes the prompt shorter and more efficient.\r\n\r\nWe also built a dashboard that shows how many tokens, energy, and water are saved after optimization.\r\n\r\nSo our main goal is to make AI usage more eco-friendly and efficient \u2014 saving energy, water, and time with every optimized prompt.",
+      "compressed": "chose project reduce use energy resources in AI tools. AI like ChatGPT Gemini tokens processed uses electricity water in data centers millions causes environmental impact. project solves optimizing prompts before AI keeps meaning same prompt shorter efficient. built dashboard tokens energy water saved after optimization. goal make AI usage eco - friendly efficient saving energy water time with optimized prompt",
+      "origin_tokens": 127,
+      "compressed_tokens": 60,
+      "energy": {
+        "before": 0.254,
+        "after": 0.12,
+        "saved": 0.134
+      },
+      "water": {
+        "before": 0.127,
+        "after": 0.06,
+        "saved": 0.067
+      }
+    },
+    {
+      "original": "Hello everyone,\r\nWe chose this project because we wanted to reduce the unnecessary use of energy and resources in AI tools.\r\n\r\nEvery time we use AI like ChatGPT or Gemini, a lot of tokens are processed. This uses electricity and water in data centers. When millions of people do this every day, it causes a big environmental impact.\r\n\r\nOur project solves this by optimizing or compressing prompts before sending them to the AI. It keeps the meaning the same but makes the prompt shorter and more efficient.\r\n\r\nWe also built a dashboard that shows how many tokens, energy, and water are saved after optimization.\r\n\r\nSo our main goal is to make AI usage more eco-friendly and efficient \u2014 saving energy, water, and time with every optimized prompt.",
+      "compressed": "chose project reduce use energy resources in AI tools. AI like ChatGPT Gemini tokens processed uses electricity water in data centers millions causes environmental impact. project solves optimizing prompts before AI keeps meaning same prompt shorter efficient. built dashboard tokens energy water saved after optimization. goal make AI usage eco - friendly efficient saving energy water time with optimized prompt",
+      "origin_tokens": 127,
+      "compressed_tokens": 60,
+      "energy": {
+        "before": 0.254,
+        "after": 0.12,
+        "saved": 0.134
+      },
+      "water": {
+        "before": 0.127,
+        "after": 0.06,
+        "saved": 0.067
+      }
+    },
+    {
+      "original": "Hello everyone,\r\nWe chose this project because we wanted to reduce the unnecessary use of energy and resources in AI tools.\r\n\r\nEvery time we use AI like ChatGPT or Gemini, a lot of tokens are processed. This uses electricity and water in data centers. When millions of people do this every day, it causes a big environmental impact.\r\n\r\nOur project solves this by optimizing or compressing prompts before sending them to the AI. It keeps the meaning the same but makes the prompt shorter and more efficient.\r\n\r\nWe also built a dashboard that shows how many tokens, energy, and water are saved after optimization.\r\n\r\nSo our main goal is to make AI usage more eco-friendly and efficient \u2014 saving energy, water, and time with every optimized prompt.",
+      "compressed": "chose project reduce use energy resources in AI tools. AI like ChatGPT Gemini tokens processed uses electricity water in data centers millions causes environmental impact. project solves optimizing prompts before AI keeps meaning same prompt shorter efficient. built dashboard tokens energy water saved after optimization. goal make AI usage eco - friendly efficient saving energy water time with optimized prompt",
+      "origin_tokens": 127,
+      "compressed_tokens": 60,
+      "energy": {
+        "before": 0.254,
+        "after": 0.12,
+        "saved": 0.134
+      },
+      "water": {
+        "before": 0.127,
+        "after": 0.06,
+        "saved": 0.067
+      }
+    },
+    {
+      "original": "Hello everyone,\r\nWe chose this project because we wanted to reduce the unnecessary use of energy and resources in AI tools.\r\n\r\nEvery time we use AI like ChatGPT or Gemini, a lot of tokens are processed. This uses electricity and water in data centers. When millions of people do this every day, it causes a big environmental impact.\r\n\r\nOur project solves this by optimizing or compressing prompts before sending them to the AI. It keeps the meaning the same but makes the prompt shorter and more efficient.\r\n\r\nWe also built a dashboard that shows how many tokens, energy, and water are saved after optimization.\r\n\r\nSo our main goal is to make AI usage more eco-friendly and efficient \u2014 saving energy, water, and time with every optimized prompt.",
+      "compressed": "chose project reduce use energy resources in AI tools. AI like ChatGPT Gemini tokens processed uses electricity water in data centers millions causes environmental impact. project solves optimizing prompts before AI keeps meaning same prompt shorter efficient. built dashboard tokens energy water saved after optimization. goal make AI usage eco - friendly efficient saving energy water time with optimized prompt",
+      "origin_tokens": 127,
+      "compressed_tokens": 60,
+      "energy": {
+        "before": 0.254,
+        "after": 0.12,
+        "saved": 0.134
+      },
+      "water": {
+        "before": 0.127,
+        "after": 0.06,
+        "saved": 0.067
+      }
+    },
+    {
+      "original": "Hello everyone,\r\nWe chose this project because we wanted to reduce the unnecessary use of energy and resources in AI tools.\r\n\r\nEvery time we use AI like ChatGPT or Gemini, a lot of tokens are processed. This uses electricity and water in data centers. When millions of people do this every day, it causes a big environmental impact.\r\n\r\nOur project solves this by optimizing or compressing prompts before sending them to the AI. It keeps the meaning the same but makes the prompt shorter and more efficient.\r\n\r\nWe also built a dashboard that shows how many tokens, energy, and water are saved after optimization.\r\n\r\nSo our main goal is to make AI usage more eco-friendly and efficient \u2014 saving energy, water, and time with every optimized prompt.",
+      "compressed": "chose project reduce use energy resources in AI tools. AI like ChatGPT Gemini tokens processed uses electricity water in data centers millions causes environmental impact. project solves optimizing prompts before AI keeps meaning same prompt shorter efficient. built dashboard tokens energy water saved after optimization. goal make AI usage eco - friendly efficient saving energy water time with optimized prompt",
+      "origin_tokens": 127,
+      "compressed_tokens": 60,
+      "energy": {
+        "before": 0.254,
+        "after": 0.12,
+        "saved": 0.134
+      },
+      "water": {
+        "before": 0.127,
+        "after": 0.06,
+        "saved": 0.067
+      }
+    },
+    {
+      "original": "?? ensures defaults instead of \u201cundefined\u201d.\r\n\r\nThe UI table is styled like your EcoPrompt dashboard \u2014 rounded, clean, readable.\r\n\r\nThe optimized prompt sits inside a soft box.\r\n\r\nYou\u2019ll never get \u201cundefined\u201d again \u2014 it\u2019ll show \u201c\u2014\u201d or computed values instead.\r\n\r\nButton styling remains consistent with your popup.html theme.",
+      "compressed": "ensures defaults undefined UI table styled EcoPrompt dashboard rounded clean readable optimized prompt soft box undefined show computed values Button styling consistent popup. html theme",
+      "origin_tokens": 48,
+      "compressed_tokens": 25,
+      "energy": {
+        "before": 0.096,
+        "after": 0.05,
+        "saved": 0.046
+      },
+      "water": {
+        "before": 0.048,
+        "after": 0.025,
+        "saved": 0.023
+      }
+    },
+    {
+      "original": "If your Flask /optimize endpoint doesn\u2019t yet send co2_saved, energy_saved, or water_saved,\r\nthe code uses default values (0.12 Wh, 0.05 L, 0.02 g).\r\n\r\nYou can easily update those values on the Flask side for real calculations.\r\n\r\nWould you like me to show how to modify your Flask /optimize route to return these values too?",
+      "compressed": "Flask optimize endpoint co2 saved energy water saved code uses default values 0. 12 Wh 0. 05 L 0. 02 g ) update values Flask side real calculations modify Flask optimize route return values",
+      "origin_tokens": 54,
+      "compressed_tokens": 34,
+      "energy": {
+        "before": 0.108,
+        "after": 0.068,
+        "saved": 0.04
+      },
+      "water": {
+        "before": 0.054,
+        "after": 0.034,
+        "saved": 0.02
+      }
+    },
+    {
+      "original": "If your Flask /optimize endpoint doesn\u2019t yet send co2_saved, energy_saved, or water_saved,\r\nthe code uses default values (0.12 Wh, 0.05 L, 0.02 g).\r\n\r\nYou can easily update those values on the Flask side for real calculations.\r\n\r\nWould you like me to show how to modify your Flask /optimize route to return these values too?",
+      "compressed": "Flask optimize endpoint co2 saved energy water saved code uses default values 0. 12 Wh 0. 05 L 0. 02 g ) update values Flask side real calculations modify Flask optimize route return values",
+      "origin_tokens": 54,
+      "compressed_tokens": 34,
+      "energy": {
+        "before": 0.108,
+        "after": 0.068,
+        "saved": 0.04
+      },
+      "water": {
+        "before": 0.054,
+        "after": 0.034,
+        "saved": 0.02
+      }
+    },
+    {
+      "original": "hello there",
+      "compressed": "hello",
+      "origin_tokens": 2,
+      "compressed_tokens": 1,
+      "energy": {
+        "before": 0.004,
+        "after": 0.002,
+        "saved": 0.002
+      },
+      "water": {
+        "before": 0.002,
+        "after": 0.001,
+        "saved": 0.001
+      }
+    },
+    {
+      "original": "The EcoPrompt repo contains a mix of Python, HTML, JavaScript, and CSS \u2014 so it\u2019s likely a web-based Python project (maybe a Flask/Django or similar) or a static web project with some backend",
+      "compressed": "EcoPrompt repo contains mix Python HTML JavaScript CSS web - based Python project Flask / Django static web project",
+      "origin_tokens": 33,
+      "compressed_tokens": 19,
+      "energy": {
+        "before": 0.066,
+        "after": 0.038,
+        "saved": 0.028
+      },
+      "water": {
+        "before": 0.033,
+        "after": 0.019,
+        "saved": 0.014
+      }
+    },
+    {
+      "original": "The EcoPrompt repo contains a mix of Python, HTML, JavaScript, and CSS \u2014 so it\u2019s likely a web-based Python project (maybe a Flask/Django or similar) or a static web project with some backend",
+      "compressed": "EcoPrompt repo contains mix Python HTML JavaScript CSS web - based Python project Flask / Django static web project",
+      "origin_tokens": 33,
+      "compressed_tokens": 19,
+      "energy": {
+        "before": 0.066,
+        "after": 0.038,
+        "saved": 0.028
+      },
+      "water": {
+        "before": 0.033,
+        "after": 0.019,
+        "saved": 0.014
+      }
+    }
+  ],
+  "sreelaasyachava@gmail.com": [
+    {
+      "id": "20260313093702436319",
+      "original": "Please provide me with a detailed explanation about how machine learning works, including the basic concepts, the main algorithms that are used in machine learning, and also explain the advantages and disadvantages of machine learning in various applications.",
+      "compressed": "provide me detailed explanation machine learning including basic concepts main algorithms explain advantages disadvantages machine learning applications",
+      "origin_tokens": 38,
+      "compressed_tokens": 17,
+      "energy": {
+        "before": 0.076,
+        "after": 0.034,
+        "saved": 0.042
+      },
+      "water": {
+        "before": 0.038,
+        "after": 0.017,
+        "saved": 0.021
+      },
+      "timestamp": "2026-03-13T09:37:02.436319"
+    },
+    {
+      "original": "i want to compress i order to save energy\r\n",
+      "compressed": "want compress order save",
+      "origin_tokens": 9,
+      "compressed_tokens": 4,
+      "energy": {
+        "before": 0.018,
+        "after": 0.008,
+        "saved": 0.01
+      },
+      "water": {
+        "before": 0.009,
+        "after": 0.004,
+        "saved": 0.005
+      },
+      "timestamp": "2026-03-12T12:53:52.700151"
+    },
+    {
+      "original": "i want to compress i order to save energy\r\n",
+      "compressed": "want compress order save",
+      "origin_tokens": 9,
+      "compressed_tokens": 4,
+      "energy": {
+        "before": 0.018,
+        "after": 0.008,
+        "saved": 0.01
+      },
+      "water": {
+        "before": 0.009,
+        "after": 0.004,
+        "saved": 0.005
+      },
+      "timestamp": "2026-03-12T10:17:36.654891"
+    },
+    {
+      "original": "i want to compress i order to save energy\r\n",
+      "compressed": "want compress order save",
+      "origin_tokens": 9,
+      "compressed_tokens": 4,
+      "energy": {
+        "before": 0.018,
+        "after": 0.008,
+        "saved": 0.01
+      },
+      "water": {
+        "before": 0.009,
+        "after": 0.004,
+        "saved": 0.005
+      },
+      "timestamp": "2026-03-12T10:14:56.408759"
+    },
+    {
+      "original": "i want to compress i order to save energy\r\n",
+      "compressed": "want compress order save",
+      "origin_tokens": 9,
+      "compressed_tokens": 4,
+      "energy": {
+        "before": 0.018,
+        "after": 0.008,
+        "saved": 0.01
+      },
+      "water": {
+        "before": 0.009,
+        "after": 0.004,
+        "saved": 0.005
+      },
+      "timestamp": "2026-03-12T10:14:49.400259"
+    },
+    {
+      "original": "i want to compress i order to save energy\r\n",
+      "compressed": "want compress order save",
+      "origin_tokens": 9,
+      "compressed_tokens": 4,
+      "energy": {
+        "before": 0.018,
+        "after": 0.008,
+        "saved": 0.01
+      },
+      "water": {
+        "before": 0.009,
+        "after": 0.004,
+        "saved": 0.005
+      },
+      "timestamp": "2026-03-12T10:04:50.749394"
+    },
+    {
+      "original": "i want to compress i order to save energy\r\n",
+      "compressed": "want compress order save",
+      "origin_tokens": 9,
+      "compressed_tokens": 4,
+      "energy": {
+        "before": 0.018,
+        "after": 0.008,
+        "saved": 0.01
+      },
+      "water": {
+        "before": 0.009,
+        "after": 0.004,
+        "saved": 0.005
+      },
+      "timestamp": "2026-03-12T10:04:44.361182"
+    },
+    {
+      "original": "i want to compress i order to save energy\r\n",
+      "compressed": "want compress order save",
+      "origin_tokens": 9,
+      "compressed_tokens": 4,
+      "energy": {
+        "before": 0.018,
+        "after": 0.008,
+        "saved": 0.01
+      },
+      "water": {
+        "before": 0.009,
+        "after": 0.004,
+        "saved": 0.005
+      },
+      "timestamp": "2026-03-12T09:59:51.117171"
+    },
+    {
+      "original": "i want to compress i order to save energy\r\n",
+      "compressed": "want compress order save",
+      "origin_tokens": 9,
+      "compressed_tokens": 4,
+      "energy": {
+        "before": 0.018,
+        "after": 0.008,
+        "saved": 0.01
+      },
+      "water": {
+        "before": 0.009,
+        "after": 0.004,
+        "saved": 0.005
+      },
+      "timestamp": "2026-03-12T09:54:07.092275"
+    },
+    {
+      "original": "i want to compress i order to save energy\r\n",
+      "compressed": "want compress order save",
+      "origin_tokens": 9,
+      "compressed_tokens": 4,
+      "energy": {
+        "before": 0.018,
+        "after": 0.008,
+        "saved": 0.01
+      },
+      "water": {
+        "before": 0.009,
+        "after": 0.004,
+        "saved": 0.005
+      },
+      "timestamp": "2026-03-12T09:54:00.091938"
+    },
+    {
+      "original": "i want to compress i order to save energy\r\n",
+      "compressed": "want compress order save",
+      "origin_tokens": 9,
+      "compressed_tokens": 4,
+      "energy": {
+        "before": 0.018,
+        "after": 0.008,
+        "saved": 0.01
+      },
+      "water": {
+        "before": 0.009,
+        "after": 0.004,
+        "saved": 0.005
+      },
+      "timestamp": "2026-03-12T09:50:07.712122"
+    },
+    {
+      "original": "i will give a prompt make it short to optimize it to save energy",
+      "compressed": "i give prompt make short optimize save",
+      "origin_tokens": 14,
+      "compressed_tokens": 7,
+      "energy": {
+        "before": 0.028,
+        "after": 0.014,
+        "saved": 0.014
+      },
+      "water": {
+        "before": 0.014,
+        "after": 0.007,
+        "saved": 0.007
+      },
+      "timestamp": "2026-03-11T14:54:52.666591"
+    }
+  ],
+  "test@example.com": [
+    {
+      "original": "Tell me a story about a dragon.",
+      "compressed": "Tell me story dragon",
+      "origin_tokens": 7,
+      "compressed_tokens": 4,
+      "energy": {
+        "before": 0.014,
+        "after": 0.008,
+        "saved": 0.006
+      },
+      "water": {
+        "before": 0.007,
+        "after": 0.004,
+        "saved": 0.003
+      },
+      "timestamp": "2026-03-12T10:27:50.170089"
+    },
+    {
+      "original": "Explain quantum computing in simple terms.",
+      "compressed": "quantum computing simple",
+      "origin_tokens": 6,
+      "compressed_tokens": 3,
+      "energy": {
+        "before": 0.012,
+        "after": 0.006,
+        "saved": 0.006
+      },
+      "water": {
+        "before": 0.006,
+        "after": 0.003,
+        "saved": 0.003
+      },
+      "timestamp": "2026-03-12T10:11:13.287715"
+    },
+    {
+      "original": "Write a long story about a cat that saves the world from an alien invasion.",
+      "compressed": "Write long story cat saves alien invasion",
+      "origin_tokens": 15,
+      "compressed_tokens": 7,
+      "energy": {
+        "before": 0.03,
+        "after": 0.014,
+        "saved": 0.016
+      },
+      "water": {
+        "before": 0.015,
+        "after": 0.007,
+        "saved": 0.008
+      },
+      "timestamp": "2026-03-12T10:03:13.584137"
+    },
+    {
+      "original": "The quick brown fox jumps over the lazy dog",
+      "compressed": "brown fox jumps lazy",
+      "origin_tokens": 9,
+      "compressed_tokens": 4,
+      "energy": {
+        "before": 0.018,
+        "after": 0.008,
+        "saved": 0.01
+      },
+      "water": {
+        "before": 0.009,
+        "after": 0.004,
+        "saved": 0.005
+      },
+      "timestamp": "2026-03-11T12:29:20.155600"
+    },
+    {
+      "original": "This is a long test prompt that needs to be compressed for energy savings",
+      "compressed": "long test prompt compressed for energy",
+      "origin_tokens": 14,
+      "compressed_tokens": 6,
+      "energy": {
+        "before": 0.028,
+        "after": 0.012,
+        "saved": 0.016
+      },
+      "water": {
+        "before": 0.014,
+        "after": 0.006,
+        "saved": 0.008
+      }
+    }
+  ],
+  "test@test.com": [
+    {
+      "original": "Explain quantum computing in a very detailed way so that a five year old can understand it. Make sure to cover all aspects including qubits, superposition, and entanglement.",
+      "compressed": "quantum computing detailed five year old understand cover aspects qubits superposition entanglement",
+      "origin_tokens": 28,
+      "compressed_tokens": 12,
+      "energy": {
+        "before": 0.056,
+        "after": 0.024,
+        "saved": 0.032
+      },
+      "water": {
+        "before": 0.028,
+        "after": 0.012,
+        "saved": 0.016
+      }
+    }
+  ]
+}

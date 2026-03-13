@@ -1,0 +1,7 @@
+POST http://127.0.0.1:5000/compress
+Content-Type: application/json
+
+{
+    "prompt": "The complex relationship between environmental policies and economic growth is a major topic of debate among global leaders. Research indicates that immediate, stringent regulations often cause a short-term recession, but long-term gains from sustainability outweigh the initial costs.",
+    "rate": 0.6
+}
